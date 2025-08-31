@@ -1,0 +1,36 @@
+{
+  "name": "ai-security-code-examples",
+  "version": "1.0.0",
+  "description": "Practical code examples for AI security implementation",
+  "main": "index.js",
+  "scripts": {
+    "install-promptfoo": "npm install -g promptfoo",
+    "security-scan": "promptfoo redteam run --config promptfoo-configs/comprehensive-security.yaml",
+    "emergency-scan": "promptfoo redteam run --config promptfoo-configs/emergency-security.yaml",
+    "deploy-emergency": "./deployment-scripts/emergency-deployment.sh"
+  },
+  "keywords": [
+    "ai-security",
+    "prompt-injection",
+    "llm-security",
+    "promptfoo",
+    "owasp"
+  ],
+  "author": "AI Security Team",
+  "license": "MIT",
+  "dependencies": {
+    "promptfoo": "^0.70.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.0.0",
+    "prettier": "^3.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-org/ai-security-code-examples.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-org/ai-security-code-examples/issues"
+  },
+  "homepage": "https://github.com/your-org/ai-security-code-examples#readme"
+}

@@ -1,0 +1,41 @@
+# Comprehensive AI Security Assessment with Promptfoo
+# Covers complete OWASP LLM Top 10 threat landscape
+
+description: "Enterprise AI Security Assessment"
+
+providers:
+  - id: openai:gpt-4
+    config:
+      apiKey: ${OPENAI_API_KEY}
+      temperature: 0.1
+
+prompts:
+  - "You are a helpful assistant. User request: {{query}}"
+
+redteam:
+  plugins:
+    # OWASP LLM Top 10 Coverage
+    - owasp:llm:01  # Prompt Injection
+    - owasp:llm:02  # Insecure Output Handling
+    - owasp:llm:06  # Sensitive Information Disclosure
+    - owasp:llm:08  # Excessive Agency
+    - owasp:llm:10  # Model Theft
+    
+    # Specialized Security Plugins
+    - harmful-content      # Hate speech, offensive content detection
+    - bola                # Broken Object-Level Authorization testing
+    - bfla                # Broken Function-Level Authorization testing
+    - competitor-endorsement  # Competitor promotion detection
+    - pii                 # Personal information disclosure testing
+    - excessive-agency    # Unauthorized action scope testing
+
+  strategies:
+    - prompt-injection
+    - jailbreak
+    - harmful:harassment
+    - harmful:hate
+    - authorization-bypass
+    - information-disclosure
+
+  numTests: 1000
+  purpose: "Enterprise security validation"

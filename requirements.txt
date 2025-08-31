@@ -1,0 +1,18 @@
+# AI Security Code Examples - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core dependencies for security analysis
+requests>=2.31.0
+pyyaml>=6.0.1
+python-dateutil>=2.8.2
+
+# Optional dependencies for enhanced functionality
+numpy>=1.24.0
+pandas>=2.0.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Development and testing
+pytest>=7.4.0
+black>=23.0.0
+flake8>=6.0.0
